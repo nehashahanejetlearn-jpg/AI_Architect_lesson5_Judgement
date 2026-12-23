@@ -1,0 +1,6 @@
+{
+  "name": "Mario's Verdict",
+  "description": "Submit any soccer opinion and let Mario, the entertaining football commentator and AI judge, score your argument from 1 to 10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
